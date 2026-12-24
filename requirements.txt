@@ -1,0 +1,38 @@
+kagglehub==1.0.3
+pandas==3.1.0
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.6.1
+nltk==3.10.4
+matplotlib==3.11.2
+seaborn==0.13.2
+ipykernel==7.4.0
+torch>=2.2,<3
+transformers>=4.41,<5
+datasets>=2.19,<5
+accelerate>=0.26
+evaluate>=0.4.2
+huggingface_hub>=0.23
+sentencepiece>=0.2.0
+streamlit>=1.50
+plotly>=5.20
+joblib
+transformers
+emoji
+
+
+
+
+
+# streamlit>=1.50
+# plotly>=5.20
+# pandas
+# numpy
+# scipy
+# scikit-learn   # use the same version as in the notebook (see saved_models/tfidf/meta.json)
+# joblib
+# nltk
+# torch
+# transformers
+# emoji          # BERTweet tweet normalisation (normalization=True)
+
